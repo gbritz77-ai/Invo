@@ -1,0 +1,13 @@
+# ---- .NET ----
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+
+# ---- Node / Vite ----
+node_modules/
+dist/
+.env
+.env.*

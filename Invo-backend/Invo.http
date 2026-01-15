@@ -1,0 +1,6 @@
+@Invo_HostAddress = http://localhost:5007
+
+GET {{Invo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
